@@ -1,0 +1,11 @@
+{
+  "topic": "taxi-late-final",
+  "source_events": 30001,
+  "sent": 30157,
+  "duplicates_injected": 150,
+  "errors_injected": 6,
+  "speed": 0.0,
+  "late_every": 100,
+  "late_minutes": 20.0,
+  "elapsed_seconds": 0.303
+}

@@ -28,3 +28,10 @@ _SUCCESS
 *.out
 *.toc
 texput.log
+
+# Part 2: keep the small recorded sample, ignore downloads and runtime state
+data/stream_source/
+data/streaming/
+results/streaming/runtime/
+results/part2.tex
+results/streaming/report_values.tex

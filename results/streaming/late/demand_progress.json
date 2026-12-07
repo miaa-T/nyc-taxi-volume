@@ -1,0 +1,3067 @@
+[
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:57:30.072Z",
+    "batchId": 0,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 82.52867871585376,
+    "durationMs": {
+      "addBatch": 8399,
+      "commitOffsets": 484,
+      "getBatch": 148,
+      "latestOffset": 812,
+      "queryPlanning": 1760,
+      "triggerExecution": 12117,
+      "walCommit": 432
+    },
+    "eventTime": {
+      "avg": "2025-01-08T22:03:39.757Z",
+      "max": "2025-01-08T22:07:08.000Z",
+      "min": "2025-01-08T22:00:00.000Z",
+      "watermark": "1970-01-01T00:00:00.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 69,
+        "numRowsUpdated": 69,
+        "allUpdatesTimeMs": 258,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 182,
+        "commitTimeMs": 611,
+        "memoryUsedBytes": 15376,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 0,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 15088
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 996,
+        "numRowsUpdated": 996,
+        "allUpdatesTimeMs": 370,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 19,
+        "commitTimeMs": 683,
+        "memoryUsedBytes": 188416,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 0,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 4,
+          "stateOnCurrentVersionSizeBytes": 188128
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": null,
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 1000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 82.52867871585376,
+        "metrics": {
+          "avgOffsetsBehindLatest": "29157.0",
+          "maxOffsetsBehindLatest": "29157",
+          "minOffsetsBehindLatest": "29157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:57:42.193Z",
+    "batchId": 1,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 82.50144377526607,
+    "processedRowsPerSecond": 179.72681524083393,
+    "durationMs": {
+      "addBatch": 4263,
+      "commitOffsets": 562,
+      "getBatch": 1,
+      "latestOffset": 1,
+      "queryPlanning": 234,
+      "triggerExecution": 5564,
+      "walCommit": 488
+    },
+    "eventTime": {
+      "avg": "2025-01-08T22:10:31.792Z",
+      "max": "2025-01-08T22:13:54.000Z",
+      "min": "2025-01-08T22:07:08.000Z",
+      "watermark": "2025-01-08T21:57:08.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 85,
+        "numRowsUpdated": 73,
+        "allUpdatesTimeMs": 206,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 132,
+        "commitTimeMs": 989,
+        "memoryUsedBytes": 26392,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 4,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 18928
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 1991,
+        "numRowsUpdated": 995,
+        "allUpdatesTimeMs": 359,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 24,
+        "commitTimeMs": 979,
+        "memoryUsedBytes": 555288,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 2,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 396552
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 1000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 2000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 82.50144377526607,
+        "processedRowsPerSecond": 179.72681524083393,
+        "metrics": {
+          "avgOffsetsBehindLatest": "28157.0",
+          "maxOffsetsBehindLatest": "28157",
+          "minOffsetsBehindLatest": "28157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:57:47.758Z",
+    "batchId": 2,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 179.69451931716083,
+    "processedRowsPerSecond": 248.94199651481202,
+    "durationMs": {
+      "addBatch": 2768,
+      "commitOffsets": 508,
+      "getBatch": 1,
+      "latestOffset": 1,
+      "queryPlanning": 214,
+      "triggerExecution": 4017,
+      "walCommit": 520
+    },
+    "eventTime": {
+      "avg": "2025-01-08T22:17:22.285Z",
+      "max": "2025-01-08T22:20:45.000Z",
+      "min": "2025-01-08T22:13:54.000Z",
+      "watermark": "2025-01-08T22:03:54.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 152,
+        "numRowsUpdated": 112,
+        "allUpdatesTimeMs": 258,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 77,
+        "commitTimeMs": 569,
+        "memoryUsedBytes": 41000,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 8,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 33376
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2460,
+        "numRowsUpdated": 995,
+        "allUpdatesTimeMs": 281,
+        "numRowsRemoved": 526,
+        "allRemovalsTimeMs": 21,
+        "commitTimeMs": 808,
+        "memoryUsedBytes": 950136,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 4,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 560896
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 2000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 3000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 179.69451931716083,
+        "processedRowsPerSecond": 248.94199651481202,
+        "metrics": {
+          "avgOffsetsBehindLatest": "27157.0",
+          "maxOffsetsBehindLatest": "27157",
+          "minOffsetsBehindLatest": "27157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:57:51.777Z",
+    "batchId": 3,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 248.8181139586962,
+    "processedRowsPerSecond": 284.4141069397042,
+    "durationMs": {
+      "addBatch": 2488,
+      "commitOffsets": 506,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 134,
+      "triggerExecution": 3516,
+      "walCommit": 379
+    },
+    "eventTime": {
+      "avg": "2025-01-08T22:23:56.187Z",
+      "max": "2025-01-08T22:27:39.000Z",
+      "min": "2025-01-08T22:00:50.000Z",
+      "watermark": "2025-01-08T22:10:45.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 168,
+        "numRowsUpdated": 78,
+        "allUpdatesTimeMs": 148,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 101,
+        "commitTimeMs": 690,
+        "memoryUsedBytes": 48720,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 12,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 37216
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2445,
+        "numRowsUpdated": 990,
+        "allUpdatesTimeMs": 183,
+        "numRowsRemoved": 1005,
+        "allRemovalsTimeMs": 23,
+        "commitTimeMs": 511,
+        "memoryUsedBytes": 792984,
+        "numRowsDroppedByWatermark": 5,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 6,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 518344
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 3000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 4000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 248.8181139586962,
+        "processedRowsPerSecond": 284.4141069397042,
+        "metrics": {
+          "avgOffsetsBehindLatest": "26157.0",
+          "maxOffsetsBehindLatest": "26157",
+          "minOffsetsBehindLatest": "26157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:57:55.295Z",
+    "batchId": 4,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 284.25241614553727,
+    "processedRowsPerSecond": 297.61904761904765,
+    "durationMs": {
+      "addBatch": 2198,
+      "commitOffsets": 482,
+      "getBatch": 1,
+      "latestOffset": 1,
+      "queryPlanning": 163,
+      "triggerExecution": 3360,
+      "walCommit": 512
+    },
+    "eventTime": {
+      "avg": "2025-01-08T22:30:53.160Z",
+      "max": "2025-01-08T22:34:29.000Z",
+      "min": "2025-01-08T22:07:49.000Z",
+      "watermark": "2025-01-08T22:17:39.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 155,
+        "numRowsUpdated": 137,
+        "allUpdatesTimeMs": 122,
+        "numRowsRemoved": 87,
+        "allRemovalsTimeMs": 60,
+        "commitTimeMs": 554,
+        "memoryUsedBytes": 62648,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 16,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 36160
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2444,
+        "numRowsUpdated": 990,
+        "allUpdatesTimeMs": 112,
+        "numRowsRemoved": 991,
+        "allRemovalsTimeMs": 16,
+        "commitTimeMs": 512,
+        "memoryUsedBytes": 710176,
+        "numRowsDroppedByWatermark": 5,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 8,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 440368
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 4000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 5000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 284.25241614553727,
+        "processedRowsPerSecond": 297.61904761904765,
+        "metrics": {
+          "avgOffsetsBehindLatest": "25157.0",
+          "maxOffsetsBehindLatest": "25157",
+          "minOffsetsBehindLatest": "25157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:57:58.657Z",
+    "batchId": 5,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 297.441998810232,
+    "processedRowsPerSecond": 293.3411557641537,
+    "durationMs": {
+      "addBatch": 2371,
+      "commitOffsets": 438,
+      "getBatch": 1,
+      "latestOffset": 2,
+      "queryPlanning": 152,
+      "triggerExecution": 3408,
+      "walCommit": 441
+    },
+    "eventTime": {
+      "avg": "2025-01-08T22:37:24.312Z",
+      "max": "2025-01-08T22:40:47.000Z",
+      "min": "2025-01-08T22:15:12.000Z",
+      "watermark": "2025-01-08T22:24:29.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 174,
+        "numRowsUpdated": 81,
+        "allUpdatesTimeMs": 162,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 52,
+        "commitTimeMs": 539,
+        "memoryUsedBytes": 58848,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 20,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 38464
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2416,
+        "numRowsUpdated": 991,
+        "allUpdatesTimeMs": 164,
+        "numRowsRemoved": 1019,
+        "allRemovalsTimeMs": 10,
+        "commitTimeMs": 458,
+        "memoryUsedBytes": 641056,
+        "numRowsDroppedByWatermark": 4,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 10,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 399544
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 5000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 6000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 297.441998810232,
+        "processedRowsPerSecond": 293.3411557641537,
+        "metrics": {
+          "avgOffsetsBehindLatest": "24157.0",
+          "maxOffsetsBehindLatest": "24157",
+          "minOffsetsBehindLatest": "24157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:02.067Z",
+    "batchId": 6,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 293.2551319648094,
+    "processedRowsPerSecond": 278.78449958182324,
+    "durationMs": {
+      "addBatch": 2382,
+      "commitOffsets": 571,
+      "getBatch": 1,
+      "latestOffset": 0,
+      "queryPlanning": 97,
+      "triggerExecution": 3587,
+      "walCommit": 530
+    },
+    "eventTime": {
+      "avg": "2025-01-08T22:43:51.968Z",
+      "max": "2025-01-08T22:47:05.000Z",
+      "min": "2025-01-08T22:21:18.000Z",
+      "watermark": "2025-01-08T22:30:47.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 157,
+        "numRowsUpdated": 126,
+        "allUpdatesTimeMs": 115,
+        "numRowsRemoved": 85,
+        "allRemovalsTimeMs": 71,
+        "commitTimeMs": 591,
+        "memoryUsedBytes": 62304,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 24,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 35120
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2499,
+        "numRowsUpdated": 990,
+        "allUpdatesTimeMs": 144,
+        "numRowsRemoved": 907,
+        "allRemovalsTimeMs": 10,
+        "commitTimeMs": 635,
+        "memoryUsedBytes": 664992,
+        "numRowsDroppedByWatermark": 5,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 12,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 493504
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 6000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 7000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 293.2551319648094,
+        "processedRowsPerSecond": 278.78449958182324,
+        "metrics": {
+          "avgOffsetsBehindLatest": "23157.0",
+          "maxOffsetsBehindLatest": "23157",
+          "minOffsetsBehindLatest": "23157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:05.656Z",
+    "batchId": 7,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 278.6291446085261,
+    "processedRowsPerSecond": 305.43677458766035,
+    "durationMs": {
+      "addBatch": 2315,
+      "commitOffsets": 449,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 103,
+      "triggerExecution": 3274,
+      "walCommit": 400
+    },
+    "eventTime": {
+      "avg": "2025-01-08T22:49:52.265Z",
+      "max": "2025-01-08T22:53:00.000Z",
+      "min": "2025-01-08T22:27:35.000Z",
+      "watermark": "2025-01-08T22:37:05.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 180,
+        "numRowsUpdated": 80,
+        "allUpdatesTimeMs": 118,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 59,
+        "commitTimeMs": 460,
+        "memoryUsedBytes": 58352,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 28,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 39712
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2536,
+        "numRowsUpdated": 990,
+        "allUpdatesTimeMs": 101,
+        "numRowsRemoved": 953,
+        "allRemovalsTimeMs": 11,
+        "commitTimeMs": 608,
+        "memoryUsedBytes": 729408,
+        "numRowsDroppedByWatermark": 5,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 14,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 518992
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 7000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 8000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 278.6291446085261,
+        "processedRowsPerSecond": 305.43677458766035,
+        "metrics": {
+          "avgOffsetsBehindLatest": "22157.0",
+          "maxOffsetsBehindLatest": "22157",
+          "minOffsetsBehindLatest": "22157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:08.933Z",
+    "batchId": 8,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 305.15715593530666,
+    "processedRowsPerSecond": 270.3433360367667,
+    "durationMs": {
+      "addBatch": 2739,
+      "commitOffsets": 396,
+      "getBatch": 1,
+      "latestOffset": 0,
+      "queryPlanning": 181,
+      "triggerExecution": 3699,
+      "walCommit": 376
+    },
+    "eventTime": {
+      "avg": "2025-01-08T22:55:42.296Z",
+      "max": "2025-01-08T22:58:45.000Z",
+      "min": "2025-01-08T22:33:09.000Z",
+      "watermark": "2025-01-08T22:43:00.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 191,
+        "numRowsUpdated": 74,
+        "allUpdatesTimeMs": 137,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 73,
+        "commitTimeMs": 555,
+        "memoryUsedBytes": 54120,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 32,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 37616
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2634,
+        "numRowsUpdated": 988,
+        "allUpdatesTimeMs": 199,
+        "numRowsRemoved": 890,
+        "allRemovalsTimeMs": 9,
+        "commitTimeMs": 600,
+        "memoryUsedBytes": 786352,
+        "numRowsDroppedByWatermark": 7,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 16,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 546208
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 8000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 9000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 305.15715593530666,
+        "processedRowsPerSecond": 270.3433360367667,
+        "metrics": {
+          "avgOffsetsBehindLatest": "21157.0",
+          "maxOffsetsBehindLatest": "21157",
+          "minOffsetsBehindLatest": "21157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:12.633Z",
+    "batchId": 9,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 270.27027027027026,
+    "processedRowsPerSecond": 245.8210422812193,
+    "durationMs": {
+      "addBatch": 2874,
+      "commitOffsets": 488,
+      "getBatch": 1,
+      "latestOffset": 0,
+      "queryPlanning": 127,
+      "triggerExecution": 4068,
+      "walCommit": 576
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:01:20.419Z",
+      "max": "2025-01-08T23:04:16.000Z",
+      "min": "2025-01-08T22:38:51.000Z",
+      "watermark": "2025-01-08T22:48:45.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 161,
+        "numRowsUpdated": 118,
+        "allUpdatesTimeMs": 128,
+        "numRowsRemoved": 100,
+        "allRemovalsTimeMs": 77,
+        "commitTimeMs": 636,
+        "memoryUsedBytes": 59720,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 36,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 33232
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2674,
+        "numRowsUpdated": 987,
+        "allUpdatesTimeMs": 131,
+        "numRowsRemoved": 947,
+        "allRemovalsTimeMs": 29,
+        "commitTimeMs": 563,
+        "memoryUsedBytes": 776184,
+        "numRowsDroppedByWatermark": 7,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 18,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 504088
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 9000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 10000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 270.27027027027026,
+        "processedRowsPerSecond": 245.8210422812193,
+        "metrics": {
+          "avgOffsetsBehindLatest": "20157.0",
+          "maxOffsetsBehindLatest": "20157",
+          "minOffsetsBehindLatest": "20157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:16.703Z",
+    "batchId": 10,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 245.7002457002457,
+    "processedRowsPerSecond": 259.94281258123215,
+    "durationMs": {
+      "addBatch": 2860,
+      "commitOffsets": 399,
+      "getBatch": 1,
+      "latestOffset": 1,
+      "queryPlanning": 174,
+      "triggerExecution": 3847,
+      "walCommit": 409
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:06:46.892Z",
+      "max": "2025-01-08T23:09:40.000Z",
+      "min": "2025-01-08T22:44:48.000Z",
+      "watermark": "2025-01-08T22:54:16.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 173,
+        "numRowsUpdated": 71,
+        "allUpdatesTimeMs": 201,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 65,
+        "commitTimeMs": 528,
+        "memoryUsedBytes": 51496,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 40,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 32832
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2746,
+        "numRowsUpdated": 988,
+        "allUpdatesTimeMs": 131,
+        "numRowsRemoved": 916,
+        "allRemovalsTimeMs": 16,
+        "commitTimeMs": 500,
+        "memoryUsedBytes": 756576,
+        "numRowsDroppedByWatermark": 7,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 20,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 554200
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 10000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 11000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 245.7002457002457,
+        "processedRowsPerSecond": 259.94281258123215,
+        "metrics": {
+          "avgOffsetsBehindLatest": "19157.0",
+          "maxOffsetsBehindLatest": "19157",
+          "minOffsetsBehindLatest": "19157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:20.553Z",
+    "batchId": 11,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 259.7402597402597,
+    "processedRowsPerSecond": 274.1979709350151,
+    "durationMs": {
+      "addBatch": 2496,
+      "commitOffsets": 561,
+      "getBatch": 1,
+      "latestOffset": 1,
+      "queryPlanning": 65,
+      "triggerExecution": 3647,
+      "walCommit": 521
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:12:18.293Z",
+      "max": "2025-01-08T23:15:28.000Z",
+      "min": "2025-01-08T22:50:03.000Z",
+      "watermark": "2025-01-08T22:59:40.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 225,
+        "numRowsUpdated": 112,
+        "allUpdatesTimeMs": 127,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 74,
+        "commitTimeMs": 553,
+        "memoryUsedBytes": 55576,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 44,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 43648
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2783,
+        "numRowsUpdated": 987,
+        "allUpdatesTimeMs": 106,
+        "numRowsRemoved": 950,
+        "allRemovalsTimeMs": 12,
+        "commitTimeMs": 493,
+        "memoryUsedBytes": 1444848,
+        "numRowsDroppedByWatermark": 8,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 22,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 890232
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 11000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 12000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 259.7402597402597,
+        "processedRowsPerSecond": 274.1979709350151,
+        "metrics": {
+          "avgOffsetsBehindLatest": "18157.0",
+          "maxOffsetsBehindLatest": "18157",
+          "minOffsetsBehindLatest": "18157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:24.202Z",
+    "batchId": 12,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 274.0476842970677,
+    "processedRowsPerSecond": 260.8242044861763,
+    "durationMs": {
+      "addBatch": 2634,
+      "commitOffsets": 486,
+      "getBatch": 1,
+      "latestOffset": 1,
+      "queryPlanning": 111,
+      "triggerExecution": 3834,
+      "walCommit": 599
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:18:09.120Z",
+      "max": "2025-01-08T23:21:06.000Z",
+      "min": "2025-01-08T22:55:58.000Z",
+      "watermark": "2025-01-08T23:05:28.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 161,
+        "numRowsUpdated": 70,
+        "allUpdatesTimeMs": 113,
+        "numRowsRemoved": 94,
+        "allRemovalsTimeMs": 58,
+        "commitTimeMs": 490,
+        "memoryUsedBytes": 61192,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 48,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 35104
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2718,
+        "numRowsUpdated": 988,
+        "allUpdatesTimeMs": 130,
+        "numRowsRemoved": 1053,
+        "allRemovalsTimeMs": 10,
+        "commitTimeMs": 700,
+        "memoryUsedBytes": 1314992,
+        "numRowsDroppedByWatermark": 7,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 24,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 906432
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 12000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 13000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 274.0476842970677,
+        "processedRowsPerSecond": 260.8242044861763,
+        "metrics": {
+          "avgOffsetsBehindLatest": "17157.0",
+          "maxOffsetsBehindLatest": "17157",
+          "minOffsetsBehindLatest": "17157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:28.037Z",
+    "batchId": 13,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 260.7561929595828,
+    "processedRowsPerSecond": 258.5315408479835,
+    "durationMs": {
+      "addBatch": 2853,
+      "commitOffsets": 497,
+      "getBatch": 1,
+      "latestOffset": 1,
+      "queryPlanning": 89,
+      "triggerExecution": 3868,
+      "walCommit": 425
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:23:48.270Z",
+      "max": "2025-01-08T23:27:03.000Z",
+      "min": "2025-01-08T23:01:40.000Z",
+      "watermark": "2025-01-08T23:11:06.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 172,
+        "numRowsUpdated": 73,
+        "allUpdatesTimeMs": 200,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 79,
+        "commitTimeMs": 593,
+        "memoryUsedBytes": 64248,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 52,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 38048
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2695,
+        "numRowsUpdated": 987,
+        "allUpdatesTimeMs": 104,
+        "numRowsRemoved": 1010,
+        "allRemovalsTimeMs": 12,
+        "commitTimeMs": 599,
+        "memoryUsedBytes": 1426088,
+        "numRowsDroppedByWatermark": 8,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 26,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 519424
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 13000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 14000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 260.7561929595828,
+        "processedRowsPerSecond": 258.5315408479835,
+        "metrics": {
+          "avgOffsetsBehindLatest": "16157.0",
+          "maxOffsetsBehindLatest": "16157",
+          "minOffsetsBehindLatest": "16157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:31.907Z",
+    "batchId": 14,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 258.39793281653743,
+    "processedRowsPerSecond": 263.5046113306983,
+    "durationMs": {
+      "addBatch": 2968,
+      "commitOffsets": 399,
+      "getBatch": 1,
+      "latestOffset": 0,
+      "queryPlanning": 49,
+      "triggerExecution": 3795,
+      "walCommit": 376
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:29:53.680Z",
+      "max": "2025-01-08T23:33:14.000Z",
+      "min": "2025-01-08T23:07:40.000Z",
+      "watermark": "2025-01-08T23:17:03.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 147,
+        "numRowsUpdated": 124,
+        "allUpdatesTimeMs": 213,
+        "numRowsRemoved": 88,
+        "allRemovalsTimeMs": 76,
+        "commitTimeMs": 750,
+        "memoryUsedBytes": 60640,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 56,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 33456
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2683,
+        "numRowsUpdated": 988,
+        "allUpdatesTimeMs": 178,
+        "numRowsRemoved": 1000,
+        "allRemovalsTimeMs": 15,
+        "commitTimeMs": 457,
+        "memoryUsedBytes": 783704,
+        "numRowsDroppedByWatermark": 7,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 28,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 586600
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 14000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 15000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 258.39793281653743,
+        "processedRowsPerSecond": 263.5046113306983,
+        "metrics": {
+          "avgOffsetsBehindLatest": "15157.0",
+          "maxOffsetsBehindLatest": "15157",
+          "minOffsetsBehindLatest": "15157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:35.705Z",
+    "batchId": 15,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 263.2964718272775,
+    "processedRowsPerSecond": 301.7501508750754,
+    "durationMs": {
+      "addBatch": 2614,
+      "commitOffsets": 238,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 113,
+      "triggerExecution": 3314,
+      "walCommit": 344
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:36:08.019Z",
+      "max": "2025-01-08T23:39:32.000Z",
+      "min": "2025-01-08T23:13:46.000Z",
+      "watermark": "2025-01-08T23:23:14.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 166,
+        "numRowsUpdated": 77,
+        "allUpdatesTimeMs": 155,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 76,
+        "commitTimeMs": 542,
+        "memoryUsedBytes": 55424,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 60,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 36800
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2593,
+        "numRowsUpdated": 989,
+        "allUpdatesTimeMs": 339,
+        "numRowsRemoved": 1079,
+        "allRemovalsTimeMs": 22,
+        "commitTimeMs": 315,
+        "memoryUsedBytes": 819152,
+        "numRowsDroppedByWatermark": 7,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 30,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 4,
+          "stateOnCurrentVersionSizeBytes": 469312
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 15000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 16000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 263.2964718272775,
+        "processedRowsPerSecond": 301.7501508750754,
+        "metrics": {
+          "avgOffsetsBehindLatest": "14157.0",
+          "maxOffsetsBehindLatest": "14157",
+          "minOffsetsBehindLatest": "14157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:39.020Z",
+    "batchId": 16,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 301.65912518853696,
+    "processedRowsPerSecond": 381.53376573826785,
+    "durationMs": {
+      "addBatch": 2053,
+      "commitOffsets": 255,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 49,
+      "triggerExecution": 2621,
+      "walCommit": 259
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:42:29.577Z",
+      "max": "2025-01-08T23:45:49.000Z",
+      "min": "2025-01-08T23:19:40.000Z",
+      "watermark": "2025-01-08T23:29:32.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 219,
+        "numRowsUpdated": 118,
+        "allUpdatesTimeMs": 81,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 53,
+        "commitTimeMs": 321,
+        "memoryUsedBytes": 60504,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 64,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 47824
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2549,
+        "numRowsUpdated": 988,
+        "allUpdatesTimeMs": 102,
+        "numRowsRemoved": 1032,
+        "allRemovalsTimeMs": 12,
+        "commitTimeMs": 376,
+        "memoryUsedBytes": 708920,
+        "numRowsDroppedByWatermark": 7,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 32,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 519424
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 16000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 17000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 301.65912518853696,
+        "processedRowsPerSecond": 381.53376573826785,
+        "metrics": {
+          "avgOffsetsBehindLatest": "13157.0",
+          "maxOffsetsBehindLatest": "13157",
+          "minOffsetsBehindLatest": "13157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:41.642Z",
+    "batchId": 17,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 381.38825324180016,
+    "processedRowsPerSecond": 289.51939779965255,
+    "durationMs": {
+      "addBatch": 2977,
+      "commitOffsets": 231,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 50,
+      "triggerExecution": 3454,
+      "walCommit": 193
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:48:44.606Z",
+      "max": "2025-01-08T23:52:02.000Z",
+      "min": "2025-01-08T23:26:01.000Z",
+      "watermark": "2025-01-08T23:35:49.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 156,
+        "numRowsUpdated": 72,
+        "allUpdatesTimeMs": 158,
+        "numRowsRemoved": 88,
+        "allRemovalsTimeMs": 80,
+        "commitTimeMs": 853,
+        "memoryUsedBytes": 62296,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 68,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 32608
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2531,
+        "numRowsUpdated": 989,
+        "allUpdatesTimeMs": 103,
+        "numRowsRemoved": 1007,
+        "allRemovalsTimeMs": 9,
+        "commitTimeMs": 445,
+        "memoryUsedBytes": 727224,
+        "numRowsDroppedByWatermark": 6,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 34,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 444256
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 17000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 18000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 381.38825324180016,
+        "processedRowsPerSecond": 289.51939779965255,
+        "metrics": {
+          "avgOffsetsBehindLatest": "12157.0",
+          "maxOffsetsBehindLatest": "12157",
+          "minOffsetsBehindLatest": "12157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:45.099Z",
+    "batchId": 18,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 289.26815157651146,
+    "processedRowsPerSecond": 236.18327822390174,
+    "durationMs": {
+      "addBatch": 2778,
+      "commitOffsets": 937,
+      "getBatch": 1,
+      "latestOffset": 1,
+      "queryPlanning": 113,
+      "triggerExecution": 4234,
+      "walCommit": 400
+    },
+    "eventTime": {
+      "avg": "2025-01-08T23:55:02.425Z",
+      "max": "2025-01-08T23:58:37.000Z",
+      "min": "2025-01-08T23:32:17.000Z",
+      "watermark": "2025-01-08T23:42:02.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 170,
+        "numRowsUpdated": 74,
+        "allUpdatesTimeMs": 120,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 92,
+        "commitTimeMs": 446,
+        "memoryUsedBytes": 62560,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 72,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 37632
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2560,
+        "numRowsUpdated": 989,
+        "allUpdatesTimeMs": 117,
+        "numRowsRemoved": 960,
+        "allRemovalsTimeMs": 13,
+        "commitTimeMs": 559,
+        "memoryUsedBytes": 653768,
+        "numRowsDroppedByWatermark": 6,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 36,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 418120
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 18000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 19000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 289.26815157651146,
+        "processedRowsPerSecond": 236.18327822390174,
+        "metrics": {
+          "avgOffsetsBehindLatest": "11157.0",
+          "maxOffsetsBehindLatest": "11157",
+          "minOffsetsBehindLatest": "11157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:49.335Z",
+    "batchId": 19,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 236.07176581680832,
+    "processedRowsPerSecond": 224.517287831163,
+    "durationMs": {
+      "addBatch": 3387,
+      "commitOffsets": 273,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 104,
+      "triggerExecution": 4454,
+      "walCommit": 685
+    },
+    "eventTime": {
+      "avg": "2025-01-09T00:01:48.200Z",
+      "max": "2025-01-09T00:05:31.000Z",
+      "min": "2025-01-08T23:39:10.000Z",
+      "watermark": "2025-01-08T23:48:37.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 150,
+        "numRowsUpdated": 118,
+        "allUpdatesTimeMs": 113,
+        "numRowsRemoved": 85,
+        "allRemovalsTimeMs": 125,
+        "commitTimeMs": 691,
+        "memoryUsedBytes": 60672,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 76,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 33248
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2505,
+        "numRowsUpdated": 990,
+        "allUpdatesTimeMs": 142,
+        "numRowsRemoved": 1045,
+        "allRemovalsTimeMs": 13,
+        "commitTimeMs": 528,
+        "memoryUsedBytes": 672760,
+        "numRowsDroppedByWatermark": 5,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 38,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 434968
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 19000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 20000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 236.07176581680832,
+        "processedRowsPerSecond": 224.517287831163,
+        "metrics": {
+          "avgOffsetsBehindLatest": "10157.0",
+          "maxOffsetsBehindLatest": "10157",
+          "minOffsetsBehindLatest": "10157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:53.790Z",
+    "batchId": 20,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 224.4668911335578,
+    "processedRowsPerSecond": 280.8988764044944,
+    "durationMs": {
+      "addBatch": 2556,
+      "commitOffsets": 324,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 166,
+      "triggerExecution": 3560,
+      "walCommit": 509
+    },
+    "eventTime": {
+      "avg": "2025-01-09T00:08:47.468Z",
+      "max": "2025-01-09T00:12:28.000Z",
+      "min": "2025-01-08T23:46:08.000Z",
+      "watermark": "2025-01-08T23:55:31.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 162,
+        "numRowsUpdated": 69,
+        "allUpdatesTimeMs": 210,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 51,
+        "commitTimeMs": 555,
+        "memoryUsedBytes": 53792,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 80,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 35968
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2415,
+        "numRowsUpdated": 990,
+        "allUpdatesTimeMs": 197,
+        "numRowsRemoved": 1080,
+        "allRemovalsTimeMs": 11,
+        "commitTimeMs": 543,
+        "memoryUsedBytes": 691912,
+        "numRowsDroppedByWatermark": 5,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 40,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 486160
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 20000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 21000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 224.4668911335578,
+        "processedRowsPerSecond": 280.8988764044944,
+        "metrics": {
+          "avgOffsetsBehindLatest": "9157.0",
+          "maxOffsetsBehindLatest": "9157",
+          "minOffsetsBehindLatest": "9157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:58:57.351Z",
+    "batchId": 21,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 280.8199943836001,
+    "processedRowsPerSecond": 288.2675122513693,
+    "durationMs": {
+      "addBatch": 2670,
+      "commitOffsets": 442,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 48,
+      "triggerExecution": 3469,
+      "walCommit": 308
+    },
+    "eventTime": {
+      "avg": "2025-01-09T00:15:47.555Z",
+      "max": "2025-01-09T00:19:48.000Z",
+      "min": "2025-01-08T23:53:00.000Z",
+      "watermark": "2025-01-09T00:02:28.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 136,
+        "numRowsUpdated": 118,
+        "allUpdatesTimeMs": 112,
+        "numRowsRemoved": 88,
+        "allRemovalsTimeMs": 95,
+        "commitTimeMs": 659,
+        "memoryUsedBytes": 57448,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 84,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 30560
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2402,
+        "numRowsUpdated": 991,
+        "allUpdatesTimeMs": 106,
+        "numRowsRemoved": 1004,
+        "allRemovalsTimeMs": 13,
+        "commitTimeMs": 537,
+        "memoryUsedBytes": 743216,
+        "numRowsDroppedByWatermark": 4,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 42,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 494368
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 21000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 22000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 280.8199943836001,
+        "processedRowsPerSecond": 288.2675122513693,
+        "metrics": {
+          "avgOffsetsBehindLatest": "8157.0",
+          "maxOffsetsBehindLatest": "8157",
+          "minOffsetsBehindLatest": "8157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:00.821Z",
+    "batchId": 22,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 288.1844380403458,
+    "processedRowsPerSecond": 290.86678301337986,
+    "durationMs": {
+      "addBatch": 2516,
+      "commitOffsets": 440,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 43,
+      "triggerExecution": 3438,
+      "walCommit": 437
+    },
+    "eventTime": {
+      "avg": "2025-01-09T00:23:22.768Z",
+      "max": "2025-01-09T00:27:33.000Z",
+      "min": "2025-01-09T00:00:24.000Z",
+      "watermark": "2025-01-09T00:09:48.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 152,
+        "numRowsUpdated": 76,
+        "allUpdatesTimeMs": 134,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 66,
+        "commitTimeMs": 710,
+        "memoryUsedBytes": 45248,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 88,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 33888
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2351,
+        "numRowsUpdated": 992,
+        "allUpdatesTimeMs": 127,
+        "numRowsRemoved": 1043,
+        "allRemovalsTimeMs": 15,
+        "commitTimeMs": 641,
+        "memoryUsedBytes": 650488,
+        "numRowsDroppedByWatermark": 3,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 44,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 398032
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 22000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 23000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 288.1844380403458,
+        "processedRowsPerSecond": 290.86678301337986,
+        "metrics": {
+          "avgOffsetsBehindLatest": "7157.0",
+          "maxOffsetsBehindLatest": "7157",
+          "minOffsetsBehindLatest": "7157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:04.260Z",
+    "batchId": 23,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 290.7822041291073,
+    "processedRowsPerSecond": 245.7606291472106,
+    "durationMs": {
+      "addBatch": 3077,
+      "commitOffsets": 486,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 83,
+      "triggerExecution": 4068,
+      "walCommit": 420
+    },
+    "eventTime": {
+      "avg": "2025-01-09T00:31:31.249Z",
+      "max": "2025-01-09T00:35:59.000Z",
+      "min": "2025-01-09T00:08:11.000Z",
+      "watermark": "2025-01-09T00:17:33.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 140,
+        "numRowsUpdated": 120,
+        "allUpdatesTimeMs": 109,
+        "numRowsRemoved": 78,
+        "allRemovalsTimeMs": 82,
+        "commitTimeMs": 712,
+        "memoryUsedBytes": 56056,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 92,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 31392
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2255,
+        "numRowsUpdated": 992,
+        "allUpdatesTimeMs": 172,
+        "numRowsRemoved": 1088,
+        "allRemovalsTimeMs": 18,
+        "commitTimeMs": 601,
+        "memoryUsedBytes": 603712,
+        "numRowsDroppedByWatermark": 3,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 46,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 388528
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 23000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 24000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 290.7822041291073,
+        "processedRowsPerSecond": 245.7606291472106,
+        "metrics": {
+          "avgOffsetsBehindLatest": "6157.0",
+          "maxOffsetsBehindLatest": "6157",
+          "minOffsetsBehindLatest": "6157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:08.331Z",
+    "batchId": 24,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 245.63989191844757,
+    "processedRowsPerSecond": 218.62702229995628,
+    "durationMs": {
+      "addBatch": 3235,
+      "commitOffsets": 549,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 114,
+      "triggerExecution": 4574,
+      "walCommit": 660
+    },
+    "eventTime": {
+      "avg": "2025-01-09T00:40:06.429Z",
+      "max": "2025-01-09T00:44:29.000Z",
+      "min": "2025-01-09T00:16:35.000Z",
+      "watermark": "2025-01-09T00:25:59.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 158,
+        "numRowsUpdated": 78,
+        "allUpdatesTimeMs": 149,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 55,
+        "commitTimeMs": 520,
+        "memoryUsedBytes": 46624,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 96,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 35136
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2166,
+        "numRowsUpdated": 993,
+        "allUpdatesTimeMs": 96,
+        "numRowsRemoved": 1082,
+        "allRemovalsTimeMs": 11,
+        "commitTimeMs": 657,
+        "memoryUsedBytes": 594440,
+        "numRowsDroppedByWatermark": 2,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 48,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 388096
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 24000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 25000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 245.63989191844757,
+        "processedRowsPerSecond": 218.62702229995628,
+        "metrics": {
+          "avgOffsetsBehindLatest": "5157.0",
+          "maxOffsetsBehindLatest": "5157",
+          "minOffsetsBehindLatest": "5157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:12.906Z",
+    "batchId": 25,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 218.5792349726776,
+    "processedRowsPerSecond": 196.61816751867872,
+    "durationMs": {
+      "addBatch": 3579,
+      "commitOffsets": 694,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 107,
+      "triggerExecution": 5086,
+      "walCommit": 700
+    },
+    "eventTime": {
+      "avg": "2025-01-09T00:48:58.663Z",
+      "max": "2025-01-09T00:53:43.000Z",
+      "min": "2025-01-09T00:25:03.000Z",
+      "watermark": "2025-01-09T00:34:29.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 143,
+        "numRowsUpdated": 93,
+        "allUpdatesTimeMs": 217,
+        "numRowsRemoved": 77,
+        "allRemovalsTimeMs": 105,
+        "commitTimeMs": 586,
+        "memoryUsedBytes": 55184,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 100,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 32016
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2166,
+        "numRowsUpdated": 993,
+        "allUpdatesTimeMs": 119,
+        "numRowsRemoved": 993,
+        "allRemovalsTimeMs": 23,
+        "commitTimeMs": 619,
+        "memoryUsedBytes": 669688,
+        "numRowsDroppedByWatermark": 2,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 50,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 432160
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 25000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 26000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 218.5792349726776,
+        "processedRowsPerSecond": 196.61816751867872,
+        "metrics": {
+          "avgOffsetsBehindLatest": "4157.0",
+          "maxOffsetsBehindLatest": "4157",
+          "minOffsetsBehindLatest": "4157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:17.994Z",
+    "batchId": 26,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 196.54088050314465,
+    "processedRowsPerSecond": 229.30520522815868,
+    "durationMs": {
+      "addBatch": 3036,
+      "commitOffsets": 436,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 108,
+      "triggerExecution": 4361,
+      "walCommit": 775
+    },
+    "eventTime": {
+      "avg": "2025-01-09T00:58:11.611Z",
+      "max": "2025-01-09T01:03:12.000Z",
+      "min": "2025-01-09T00:34:26.000Z",
+      "watermark": "2025-01-09T00:43:43.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 203,
+        "numRowsUpdated": 121,
+        "allUpdatesTimeMs": 164,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 59,
+        "commitTimeMs": 678,
+        "memoryUsedBytes": 56152,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 104,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 44496
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2050,
+        "numRowsUpdated": 994,
+        "allUpdatesTimeMs": 128,
+        "numRowsRemoved": 1110,
+        "allRemovalsTimeMs": 16,
+        "commitTimeMs": 525,
+        "memoryUsedBytes": 623848,
+        "numRowsDroppedByWatermark": 1,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 52,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 397168
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 26000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 27000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 196.54088050314465,
+        "processedRowsPerSecond": 229.30520522815868,
+        "metrics": {
+          "avgOffsetsBehindLatest": "3157.0",
+          "maxOffsetsBehindLatest": "3157",
+          "minOffsetsBehindLatest": "3157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:22.357Z",
+    "batchId": 27,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 229.20009168003665,
+    "processedRowsPerSecond": 184.91124260355028,
+    "durationMs": {
+      "addBatch": 4001,
+      "commitOffsets": 651,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 90,
+      "triggerExecution": 5408,
+      "walCommit": 662
+    },
+    "eventTime": {
+      "avg": "2025-01-09T01:07:08.895Z",
+      "max": "2025-01-09T01:11:32.000Z",
+      "min": "2025-01-09T00:43:36.000Z",
+      "watermark": "2025-01-09T00:53:12.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 138,
+        "numRowsUpdated": 71,
+        "allUpdatesTimeMs": 115,
+        "numRowsRemoved": 81,
+        "allRemovalsTimeMs": 60,
+        "commitTimeMs": 695,
+        "memoryUsedBytes": 58776,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 108,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 28032
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2035,
+        "numRowsUpdated": 994,
+        "allUpdatesTimeMs": 139,
+        "numRowsRemoved": 1009,
+        "allRemovalsTimeMs": 13,
+        "commitTimeMs": 552,
+        "memoryUsedBytes": 635032,
+        "numRowsDroppedByWatermark": 1,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 54,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 356128
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 27000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 28000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 229.20009168003665,
+        "processedRowsPerSecond": 184.91124260355028,
+        "metrics": {
+          "avgOffsetsBehindLatest": "2157.0",
+          "maxOffsetsBehindLatest": "2157",
+          "minOffsetsBehindLatest": "2157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:27.766Z",
+    "batchId": 28,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 184.87705675725644,
+    "processedRowsPerSecond": 177.61989342806396,
+    "durationMs": {
+      "addBatch": 3850,
+      "commitOffsets": 930,
+      "getBatch": 1,
+      "latestOffset": 1,
+      "queryPlanning": 79,
+      "triggerExecution": 5630,
+      "walCommit": 768
+    },
+    "eventTime": {
+      "avg": "2025-01-09T01:15:42.536Z",
+      "max": "2025-01-09T01:20:16.000Z",
+      "min": "2025-01-09T00:52:08.000Z",
+      "watermark": "2025-01-09T01:01:32.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 133,
+        "numRowsUpdated": 120,
+        "allUpdatesTimeMs": 106,
+        "numRowsRemoved": 70,
+        "allRemovalsTimeMs": 51,
+        "commitTimeMs": 537,
+        "memoryUsedBytes": 55000,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 112,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 29936
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2133,
+        "numRowsUpdated": 993,
+        "allUpdatesTimeMs": 191,
+        "numRowsRemoved": 895,
+        "allRemovalsTimeMs": 14,
+        "commitTimeMs": 633,
+        "memoryUsedBytes": 645768,
+        "numRowsDroppedByWatermark": 2,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 56,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 476224
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 28000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 29000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 184.87705675725644,
+        "processedRowsPerSecond": 177.61989342806396,
+        "metrics": {
+          "avgOffsetsBehindLatest": "1157.0",
+          "maxOffsetsBehindLatest": "1157",
+          "minOffsetsBehindLatest": "1157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:33.398Z",
+    "batchId": 29,
+    "numInputRows": 1000,
+    "inputRowsPerSecond": 177.5568181818182,
+    "processedRowsPerSecond": 185.15089798185522,
+    "durationMs": {
+      "addBatch": 4347,
+      "commitOffsets": 273,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 106,
+      "triggerExecution": 5401,
+      "walCommit": 669
+    },
+    "eventTime": {
+      "avg": "2025-01-09T01:24:09.485Z",
+      "max": "2025-01-09T01:28:40.000Z",
+      "min": "2025-01-09T01:00:26.000Z",
+      "watermark": "2025-01-09T01:10:16.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 143,
+        "numRowsUpdated": 70,
+        "allUpdatesTimeMs": 88,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 46,
+        "commitTimeMs": 378,
+        "memoryUsedBytes": 43280,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 116,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 32016
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 2121,
+        "numRowsUpdated": 993,
+        "allUpdatesTimeMs": 121,
+        "numRowsRemoved": 1005,
+        "allRemovalsTimeMs": 14,
+        "commitTimeMs": 497,
+        "memoryUsedBytes": 712440,
+        "numRowsDroppedByWatermark": 2,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 58,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 5,
+          "stateOnCurrentVersionSizeBytes": 456784
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 29000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 30000
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 177.5568181818182,
+        "processedRowsPerSecond": 185.15089798185522,
+        "metrics": {
+          "avgOffsetsBehindLatest": "157.0",
+          "maxOffsetsBehindLatest": "157",
+          "minOffsetsBehindLatest": "157"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:38.801Z",
+    "batchId": 30,
+    "numInputRows": 157,
+    "inputRowsPerSecond": 29.057930779196745,
+    "processedRowsPerSecond": 39.27945959469602,
+    "durationMs": {
+      "addBatch": 3254,
+      "commitOffsets": 339,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 102,
+      "triggerExecution": 3997,
+      "walCommit": 297
+    },
+    "eventTime": {
+      "avg": "2025-01-09T01:27:38.841Z",
+      "max": "2025-01-09T01:29:59.000Z",
+      "min": "2025-01-09T01:09:00.000Z",
+      "watermark": "2025-01-09T01:18:40.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 71,
+        "numRowsUpdated": 43,
+        "allUpdatesTimeMs": 112,
+        "numRowsRemoved": 72,
+        "allRemovalsTimeMs": 69,
+        "commitTimeMs": 501,
+        "memoryUsedBytes": 39784,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 120,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 17040
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 1300,
+        "numRowsUpdated": 148,
+        "allUpdatesTimeMs": 103,
+        "numRowsRemoved": 969,
+        "allRemovalsTimeMs": 9,
+        "commitTimeMs": 402,
+        "memoryUsedBytes": 539720,
+        "numRowsDroppedByWatermark": 2,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 60,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 1,
+          "stateOnCurrentVersionSizeBytes": 266704
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 30000
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 157,
+        "inputRowsPerSecond": 29.057930779196745,
+        "processedRowsPerSecond": 39.27945959469602,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "00b48fe8-a1f3-498d-8306-56b93f64834d",
+    "runId": "caefa5a3-5705-492f-b05d-7bf6ada55275",
+    "name": "demand",
+    "timestamp": "2026-12-07T18:59:42.800Z",
+    "batchId": 31,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "addBatch": 2680,
+      "commitOffsets": 260,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 75,
+      "triggerExecution": 3344,
+      "walCommit": 320
+    },
+    "eventTime": {
+      "watermark": "2025-01-09T01:19:59.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 71,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 5,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 45,
+        "commitTimeMs": 501,
+        "memoryUsedBytes": 20976,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 124,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 16016
+        }
+      },
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 1151,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 3,
+        "numRowsRemoved": 149,
+        "allRemovalsTimeMs": 94,
+        "commitTimeMs": 585,
+        "memoryUsedBytes": 481376,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 2,
+        "numStateStoreInstances": 2,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 62,
+          "loadedMapCacheMissCount": 0,
+          "numDroppedDuplicateRows": 0,
+          "stateOnCurrentVersionSizeBytes": 225480
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[taxi-late-final]]",
+        "startOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "endOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "latestOffset": {
+          "taxi-late-final": {
+            "0": 30157
+          }
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[/app/data/streaming/late/demand]",
+      "numOutputRows": -1
+    }
+  }
+]

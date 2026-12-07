@@ -1,0 +1,15 @@
+{
+  "source_table": "data/processed/yellow_trips_cleaned",
+  "zone_source_table": "data/processed/taxi_zone_lookup",
+  "start_inclusive": "2022-01-01",
+  "end_exclusive": "2025-01-01",
+  "in_period_trips": 119117718,
+  "zone_count": 265,
+  "baseline_rows": 178080,
+  "grouping": [
+    "PULocationID",
+    "weekday (Sunday=1)",
+    "quarter (0-95)"
+  ],
+  "denominator": "All calendar days with the matching weekday in 2022-2024"
+}

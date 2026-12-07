@@ -1,0 +1,222 @@
+{
+  "run": "within",
+  "config": {
+    "topic": "taxi-within-final",
+    "watermark": "10 minutes",
+    "max_offsets": 1000,
+    "sample_sha256": "9cf9bdfe5f3fbf020548748598837085138f3de8b1aaac38e09a8ec039facd86",
+    "window": "15 minutes",
+    "schema_version": 1
+  },
+  "report_start": "2025-01-08T17:00:00",
+  "report_end_exclusive": "2025-01-08T20:00:00",
+  "watermark": "2025-01-09T01:19:59.000Z",
+  "quality_counts": {
+    "valid": 30150,
+    "unknown_zone": 1,
+    "malformed_json": 1,
+    "missing_field": 1,
+    "negative_duration": 2,
+    "invalid_type": 1,
+    "outside_sample_period": 1
+  },
+  "raw_messages": 30157,
+  "valid_distinct_events_before_watermark": 30000,
+  "delay_percentile_order": [
+    0.5,
+    0.95,
+    0.99,
+    1
+  ],
+  "replay_delay_percentiles": [
+    0.0,
+    0.0,
+    0.0,
+    120.0
+  ],
+  "transport_percentiles": [
+    0.0029909610748291016,
+    0.005413055419921875,
+    0.005831003189086914,
+    0.006281852722167969
+  ],
+  "minimum_source_age_seconds": 60283550.487999916,
+  "state_operators": {
+    "stateStoreSave": {
+      "duplicates_dropped": 0,
+      "rows_dropped_by_watermark": 0,
+      "peak_state_rows": 218
+    },
+    "dedupe": {
+      "duplicates_dropped": 150,
+      "rows_dropped_by_watermark": 0,
+      "peak_state_rows": 2805
+    }
+  },
+  "sessions": [
+    {
+      "started_at": "2026-12-07T18:56:06.267851+00:00",
+      "ended_at": "2026-12-07T18:58:31.409409+00:00",
+      "duration_seconds": 145.158,
+      "trigger": "availableNow"
+    }
+  ],
+  "committed_demand_rows_all_final_windows": 1095,
+  "reported_zone_windows": 3180,
+  "observed_pickups": 26550,
+  "batch_reference_pickups": 26550,
+  "missing_from_stream_in_report_period": 0,
+  "expected_pickups": 24155.80128205128,
+  "largest_absolute_differences": [
+    {
+      "PULocationID": 162,
+      "window_start": "2025-01-08T18:00:00.000",
+      "weekday": 4,
+      "quarter": 72,
+      "Zone": "Midtown East",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 15492,
+      "expected_pickups": 99.3076923077,
+      "observed_pickups": 197,
+      "batch_pickups": 197,
+      "difference": 97.6923076923,
+      "ratio": 1.9837335399
+    },
+    {
+      "PULocationID": 161,
+      "window_start": "2025-01-08T19:00:00.000",
+      "weekday": 4,
+      "quarter": 76,
+      "Zone": "Midtown Center",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 19984,
+      "expected_pickups": 128.1025641026,
+      "observed_pickups": 209,
+      "batch_pickups": 209,
+      "difference": 80.8974358974,
+      "ratio": 1.6315052042
+    },
+    {
+      "PULocationID": 161,
+      "window_start": "2025-01-08T17:45:00.000",
+      "weekday": 4,
+      "quarter": 71,
+      "Zone": "Midtown Center",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 19254,
+      "expected_pickups": 123.4230769231,
+      "observed_pickups": 203,
+      "batch_pickups": 203,
+      "difference": 79.5769230769,
+      "ratio": 1.644749143
+    },
+    {
+      "PULocationID": 161,
+      "window_start": "2025-01-08T18:30:00.000",
+      "weekday": 4,
+      "quarter": 74,
+      "Zone": "Midtown Center",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 19580,
+      "expected_pickups": 125.5128205128,
+      "observed_pickups": 201,
+      "batch_pickups": 201,
+      "difference": 75.4871794872,
+      "ratio": 1.6014300306
+    },
+    {
+      "PULocationID": 161,
+      "window_start": "2025-01-08T18:15:00.000",
+      "weekday": 4,
+      "quarter": 73,
+      "Zone": "Midtown Center",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 19564,
+      "expected_pickups": 125.4102564103,
+      "observed_pickups": 200,
+      "batch_pickups": 200,
+      "difference": 74.5897435897,
+      "ratio": 1.5947658965
+    },
+    {
+      "PULocationID": 162,
+      "window_start": "2025-01-08T17:45:00.000",
+      "weekday": 4,
+      "quarter": 71,
+      "Zone": "Midtown East",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 15112,
+      "expected_pickups": 96.8717948718,
+      "observed_pickups": 171,
+      "batch_pickups": 171,
+      "difference": 74.1282051282,
+      "ratio": 1.765219693
+    },
+    {
+      "PULocationID": 161,
+      "window_start": "2025-01-08T18:00:00.000",
+      "weekday": 4,
+      "quarter": 72,
+      "Zone": "Midtown Center",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 20041,
+      "expected_pickups": 128.4679487179,
+      "observed_pickups": 200,
+      "batch_pickups": 200,
+      "difference": 71.5320512821,
+      "ratio": 1.5568085425
+    },
+    {
+      "PULocationID": 161,
+      "window_start": "2025-01-08T18:45:00.000",
+      "weekday": 4,
+      "quarter": 75,
+      "Zone": "Midtown Center",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 19478,
+      "expected_pickups": 124.858974359,
+      "observed_pickups": 195,
+      "batch_pickups": 195,
+      "difference": 70.141025641,
+      "ratio": 1.5617619879
+    },
+    {
+      "PULocationID": 170,
+      "window_start": "2025-01-08T18:00:00.000",
+      "weekday": 4,
+      "quarter": 72,
+      "Zone": "Murray Hill",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 11578,
+      "expected_pickups": 74.2179487179,
+      "observed_pickups": 129,
+      "batch_pickups": 129,
+      "difference": 54.7820512821,
+      "ratio": 1.7381240283
+    },
+    {
+      "PULocationID": 161,
+      "window_start": "2025-01-08T19:15:00.000",
+      "weekday": 4,
+      "quarter": 77,
+      "Zone": "Midtown Center",
+      "Borough": "Manhattan",
+      "historical_days": 156,
+      "historical_pickups": 19021,
+      "expected_pickups": 121.9294871795,
+      "observed_pickups": 171,
+      "batch_pickups": 171,
+      "difference": 49.0705128205,
+      "ratio": 1.4024499238
+    }
+  ]
+}

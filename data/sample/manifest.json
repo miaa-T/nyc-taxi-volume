@@ -1,0 +1,15 @@
+{
+  "source_url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet",
+  "terms_url": "https://www.nyc.gov/home/terms-of-use.page",
+  "source_file": "yellow_tripdata_2025-01.parquet",
+  "source_sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+  "sample_sha256": "9cf9bdfe5f3fbf020548748598837085138f3de8b1aaac38e09a8ec039facd86",
+  "checksum_scope": "Uncompressed UTF-8 JSONL bytes",
+  "rows": 30001,
+  "selection_start_inclusive": "2025-01-08T17:00:00",
+  "selection_end_exclusive": "2025-01-08T20:30:00",
+  "first_pickup": "2025-01-08T17:00:00",
+  "last_pickup": "2025-01-08T20:29:59",
+  "time_zone": "America/New_York",
+  "cleaning": "None. Selection by pickup time only; all source columns retained."
+}

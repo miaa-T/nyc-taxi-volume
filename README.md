@@ -1,5 +1,9 @@
 # NYC Yellow Taxi Demand Analysis
 
+Part 1 is described below. For the streaming extension (Part 2), see
+[streaming/README.md](streaming/README.md) for the commands and experiments,
+and [results/part2.pdf](results/part2.pdf) for the report.
+
 ## 1. Project Overview
 
 This project analyses New York City Yellow Taxi trip records using Apache Spark and Spark SQL.

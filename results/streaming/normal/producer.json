@@ -1,0 +1,11 @@
+{
+  "topic": "taxi-normal-final",
+  "source_events": 30001,
+  "sent": 30001,
+  "duplicates_injected": 0,
+  "errors_injected": 0,
+  "speed": 60.0,
+  "late_every": 0,
+  "late_minutes": 20,
+  "elapsed_seconds": 209.986
+}
